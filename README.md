@@ -1,55 +1,26 @@
 # saianirudhB.github.io
 
-Personal site for **Sai Anirudh Boorla** — DevOps Engineer (AWS, Terraform, Kubernetes, GitHub Actions).
+My personal website, live at https://saianirudhb.github.io/
 
-Live at **https://saianirudhb.github.io/**
+It's a simple one page site written in plain HTML, CSS and JavaScript, with no frameworks. GitHub Pages hosts it straight from the main branch.
 
-## Tech stack
+## Files
 
-Plain, dependency-free static web — no framework, no build step:
+- `index.html` - the page
+- `styles.css` - styling
+- `script.js` - mobile menu, scroll effects and footer year
+- `assets/` - favicon and my CV
+- `scripts/check-links.js` - checks that links and files on the page exist
+- `.github/workflows/ci.yml` - runs an HTML check and the link check on every push
 
-- **HTML5** — a single semantic `index.html` (nav, hero, impact stats, about, selected work, experience, stack, contact)
-- **CSS3** — custom styles in `styles.css` (CSS variables, Flexbox/Grid, Google Fonts, scroll-reveal transitions, mobile breakpoints). No CSS framework.
-- **Vanilla JavaScript** — `script.js` handles the mobile nav toggle, scroll-reveal via `IntersectionObserver`, and the footer year. No libraries, no bundler.
-- **GitHub Actions** — `.github/workflows/ci.yml` runs on every push/PR: HTML validation (`html-validate`) and an internal link/anchor check (`scripts/check-links.js`).
-
-## Deployment
-
-This repo is a `<username>.github.io` repository, so GitHub Pages serves it directly from the `main` branch root — there is no build step and no publish branch to manage. Pushing to `main` is the deploy.
-
-## Local development
-
-No install required. From the project root, serve the directory with any static file server, for example:
+## Run it locally
 
 ```bash
 python3 -m http.server 8000
-# then open http://localhost:8000
 ```
 
-or, with Node:
-
-```bash
-npx serve .
-```
-
-## Project structure
-
-```
-.
-├── index.html                  # page content/structure
-├── styles.css                  # all styling
-├── script.js                   # nav toggle, scroll-reveal, footer year
-├── assets/
-│   └── favicon.svg             # SVG "SB" monogram favicon
-├── scripts/
-│   └── check-links.js          # CI: verifies internal anchors & local refs resolve
-├── .github/workflows/ci.yml    # CI: html-validate + link check on push/PR
-├── LICENSE
-└── README.md
-```
+Then open http://localhost:8000
 
 ## Contact
 
-- Email: saianirudhboorla2001@gmail.com
-- GitHub: [github.com/saianirudhB](https://github.com/saianirudhB)
-- LinkedIn: [linkedin.com/in/sai-anirudh-boorla2001](https://linkedin.com/in/sai-anirudh-boorla2001)
+saianirudhboorla2001@gmail.com · [LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla/) · [GitHub](https://github.com/saianirudhB)
