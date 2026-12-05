@@ -23,4 +23,4 @@ Then open http://localhost:8000
 
 ## Contact
 
-saianirudhboorla2001@gmail.com · [LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla-17a110142/) · [GitHub](https://github.com/saianirudhB)
+saianirudhboorla2001@gmail.com · [LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla/) · [GitHub](https://github.com/saianirudhB)
